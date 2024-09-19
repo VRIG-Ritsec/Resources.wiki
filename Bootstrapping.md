@@ -7,11 +7,11 @@ Use the following commands to download the toolchains for i686 and x86_64 into `
 cd ~
 mkdir toolchains && cd toolchains
 
-mkdir i686-elf-tools && cd i686-elf-tools
+mkdir i686 && cd i686
 wget https://github.com/lordmilko/i686-elf-tools/releases/download/13.2.0/i686-elf-tools-linux.zip
 unzip i686-elf-tools-linux.zip && rm i686-elf-tools-linux.zip
 
-mkdir ../x86_64-elf-tools && cd ../x86_64-elf-tools
+mkdir ../x86_64 && cd ../x86_64
 wget https://github.com/lordmilko/i686-elf-tools/releases/download/13.2.0/x86_64-elf-tools-linux.zip
 unzip x86_64-elf-tools-linux.zip && rm x86_64-elf-tools-linux.zip
 ```
