@@ -42,7 +42,7 @@ QEMU will wait for a gdb connection. So, in a separate terminal, run:
 ```bash
 gdb -x gdb.sh kernel
 ```
-The -x option executes gdb commands from a file. In our case, it sets our architecture to `i386:x86-64`, connects to QEMU and sets a hardware-assisted breakpoint on `_start`.
+The -x option executes gdb commands from a file. In our case, `gdb.sh` sets our architecture to `i386:x86-64`, connects to QEMU and sets a hardware-assisted breakpoint on `_start`.
 
 You can now use gdb normally. To launch the kernel, type `c`:
 ```bash
