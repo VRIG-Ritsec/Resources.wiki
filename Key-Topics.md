@@ -1,13 +1,23 @@
 ## Kernel/Userspace/Operating Systems
 
-Operating Systems are the central piece of what makes your computer tick. Operating Systems can roughly be split into 2 major components: kernel space and user space. Kernel space is reserved for the kernel, kernel extensions and device drivers while user spaces runs your applications such as games and your web browser. Modern operating systems typically use virtual memory to separate address spaces or parts of address spaces into kernel space and user space. 
+Operating Systems are the central piece of what makes your computer tick. Operating Systems can roughly be split into 2 major components: kernel space and user space. Kernel space is reserved for the kernel, kernel extensions and device drivers while user space runs your applications such as games and your web browser. The kernel is the underlying software that interfaces between your hardware and processes and manages system resources.
+
+![](https://www.redhat.com/rhdc/managed-files/2015/07/user-space-vs-kernel-space-simple-user-space.png)
 
 ## x86-64
 
+x86 is a popular computer architecture for CPUs which supports a wide range of instructions that can perform various tasks. x86_64 is an extension on top of x86 which introduces 64-bit support while x86 is traditionally 32-bit. Some popular x86 processors include Intel Core processors and AMD Ryzen processors. C, C++ and x86 assembly are commonly used to program x86. 
 
+## Hypervisors/Virtual Machine Monitors
 
-## Hypervisors
+A hypervisor or virtual machine monitor (VMM) acts as a host to guest software, virtual machines in our case. A virtual machine (VM) is a guest software environment consisting of an operating system and applications. The VM behaves as if it was running directly on a platform without a VMM but with reduced privileges so the VMM can maintain control of the platform's resources. There are 2 main types of hypervisors, type 1 and type 2. Type 1 hypervisors run on the host's hardware and directly allocated the host's resources to the VM. Type 2 hypervisors run as a an application on the host's operating system and negotiate with the host's kernel to allocate resources for the VM.
+
+![image](https://github.com/user-attachments/assets/001201bb-dcda-4f56-a0ba-786c5d6b2ff0)
 
 ## KVM
 
+
+
 ## Fuzzing
+
+## SSH
