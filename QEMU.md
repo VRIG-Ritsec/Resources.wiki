@@ -46,3 +46,5 @@ target remote :1234
 The first command sets the architecture to support both x86-64 and i386. The second command connects to the GDB server on port 1234. 
 
 From here, GDB acts exactly the same as if you were debugging any other program. 
+
+## QEMU Monitor
