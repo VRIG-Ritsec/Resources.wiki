@@ -10,13 +10,13 @@ x86 is a popular computer architecture for CPUs which supports a wide range of i
 
 ## Hypervisors/Virtual Machine Monitors
 
-A hypervisor or virtual machine monitor (VMM) acts as a host to guest software. A virtual machine (VM) is a guest software environment consisting of an operating system and applications. The VM behaves as if it was running directly on a platform without a VMM but with reduced privileges so the VMM can maintain control of the platform's resources. There are 2 main types of hypervisors, type 1 and type 2. Type 1 hypervisors run with full control of the host's processors and resources and directly allocates those resources to VMs. Type 2 hypervisors run as a an application on the host's operating system and negotiate with the host's kernel to allocate resources to VMs.
+A hypervisor or virtual machine monitor (VMM) acts as a host to guest software, with full control of the host machine's processor(s) and other hardware. A virtual machine (VM) is a guest software environment consisting of an operating system and applications. The VM behaves as if it was running directly on a platform without a VMM but with reduced privileges so the VMM can maintain control of the host machine's resources.
 
 ![image](https://github.com/user-attachments/assets/001201bb-dcda-4f56-a0ba-786c5d6b2ff0)
 
 ## KVM
 
-
+Kernel-based Virtual Machine (KVM) is an open source virtualization solution for Linux running x86 hardware with support for virtualization (Intel VT or AMD-V). KVM consists of one kernel module, kvm.ko, that provides the core virtualization infrastructure and a processor specific kernel module, kvm-intel.ko or kvm-amd.ko.  
 
 ## Fuzzing
 
