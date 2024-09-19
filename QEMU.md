@@ -8,4 +8,5 @@ KVM mode works with your CPU directly to create a virtual environment. This leve
 
 ## QEMU Features
 
-QEMU has many features that we will use throughout this project. 
+QEMU has many features that we will use throughout this project. One of the main features is debugging via GDB. Through QEMU, we are able to walk through the program step-by-step as QEMU sees it. 
+
