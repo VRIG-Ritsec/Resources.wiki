@@ -16,4 +16,16 @@ wget https://github.com/lordmilko/i686-elf-tools/releases/download/13.2.0/x86_64
 unzip x86_64-elf-tools-linux.zip && rm x86_64-elf-tools-linux.zip
 ```
 
+## Compiling the Kernel
+Source for the kernel can be found here [src repo]. Run the following commands to get started:
+```bash
+git clone ...
+cd ...
+```
 
+If you didn't download the toolchains into your home directory, modify the path in the Makefile for `i686-elf-gcc` or `x86_64-elf-gcc` to where you downloaded the toolchains. 
+
+Otherwise, to compile the kernel simply run:
+```bash
+make
+``` 
