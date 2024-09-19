@@ -1,4 +1,4 @@
-QEMU, otherwise known as "Quick Emulator" is a key piece of software that is able to emulate software as well as run VMs. 
+QEMU, otherwise known as "Quick Emulator" is a key piece of software that is able to emulate software as well as run VMs.
 
 QEMU has two modes: system-mode and user-mode. System-mode can be used for running bare-metal applications (i.e., firmware or OSes) and user-mode can be used to run user programs. 
 
@@ -6,7 +6,25 @@ QEMU also has two emulations modes: TCG and KVM. TCG aka Tiny-Code Generator all
 
 KVM mode works with your CPU directly to create a virtual environment. This leverages virtualization extensions built into your CPU (i.e., Intel VT-X, AMD-V) to run VMs natively. With KVM and underlying virtualization extensions, CPU operations are performed by the CPU resulting in almost native speeds. 
 
+## Launching a program in QEMU
+
+To launch a program in QEMU, use the qemu command. All system-mode qemu programs start with `qemu-system-` and all user-mode qemu programs start with `qemu-`. We will be focusing on system-mode. 
+
+Suppose you have developed a kernel program that is in a file called `kernel`. To launch your kernel in QEMU run:
+
+`qemu-system-x86_64 -kernel kernel`
+
+If you are running this in a terminal-only environment (i.e., an SSH session), run:
+
+`qemu-system-x86_64 -kernel kernel -nographic`
+
+The `-nographic` prevents qemu from opening a display. Otherwise, by default, QEMU will attempt to open up a display that serves as a virtual monitor for your VM. 
+
 ## QEMU Features
 
-QEMU has many features that we will use throughout this project. One of the main features is debugging via GDB. Through QEMU, we are able to walk through the program step-by-step as QEMU sees it. 
+QEMU has many features that we will use throughout this project. One of the main features is debugging via GDB. Through QEMU, we are able to walk through the program step-by-step and potentially debug any errors as well as get introspection into how the CPU is operating. 
+
+To debug your kernel via QEMU, run: 
+
+`qemu-system-x86_64 -kernel kernel -nographic -s -S`
 
