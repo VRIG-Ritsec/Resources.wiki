@@ -1,3 +1,14 @@
+# Openstack and creating a machine
+
+## Creating a OpenStack account
+
+Begin by getting an openstack account (If you do not have one already). To do this, go to https://help.ritsec.cloud/ and click **Sign-In With Google**. From here, sign in with your RIT account. 
+
+This should land you
+
+
+# Setting up the machine
+
 ## Installing the Toolchains
 A toolchain is a collection of programs which gives us the necessary tools to develop for our custom operating system. This includes a cross-compiler that we'll use to compile the kernel. Since we are developing for our custom operating system, not Linux, we can't use the gcc that is provided through our package manager because it assumes the code will be run on the host. The cross-compiler will have a generic target (i686-elf or x86_86-elf) allowing us to compile software for our custom operating system without the worry of unexpected behavior. 
 
