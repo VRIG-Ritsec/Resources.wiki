@@ -1,4 +1,6 @@
-# Openstack and creating a machine
+# OpenStack and creating a machine
+
+This project will be happening on RITSEC's stack. 
 
 ## Creating a OpenStack account
 
