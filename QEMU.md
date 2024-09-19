@@ -2,4 +2,10 @@ QEMU, otherwise known as "Quick Emulator" is a key piece of software that is abl
 
 QEMU has two modes: system-mode and user-mode. System-mode can be used for running bare-metal applications (i.e., firmware or OSes) and user-mode can be used to run user programs. 
 
-QEMU also has two emulations modes: TCG and KVM. TCG aka Tiny-Code Generator allows one to run applications compiled for a different architecture. For example, if you have a program compiled for arm64 and you want to run it on x86, you can do that via TCG. TCG works on both user-mode and system-mode. KVM is intended for running VMs natively (i.e., without TCG). KVM mode works with your CPU directly to create a virtual environment. This leverages virtualization extensions built into your CPU (i.e., Intel VT-X, AMD-V) to 
+QEMU also has two emulations modes: TCG and KVM. TCG aka Tiny-Code Generator allows one to run applications compiled for a different architecture. For example, if you have a program compiled for arm64 and you want to run it on x86, you can do that via TCG. TCG works on both user-mode and system-mode. KVM is intended for running VMs natively (i.e., without TCG). TCG is very slow as it is software based emulation meaning it attempts to emulate every operation of the CPU (i.e., memory, interrupts, exceptions, etc.) purely in software. This results in relatively slow operation.
+
+KVM mode works with your CPU directly to create a virtual environment. This leverages virtualization extensions built into your CPU (i.e., Intel VT-X, AMD-V) to run VMs natively. With KVM and underlying virtualization extensions, CPU operations are performed by the CPU resulting in almost native speeds. 
+
+## QEMU Features
+
+QEMU has many features that we will use throughout this project. 
