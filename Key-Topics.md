@@ -1,4 +1,4 @@
-## Kernel/Userspace/OS
+## Kernel/Userspace/Operating Systems
 
 ## x86-64
 
