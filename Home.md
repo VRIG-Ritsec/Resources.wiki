@@ -1,1 +1,1 @@
-Welcome to the Resources wiki!
+This Wiki contains all the resources for this projects including key-terms, guides, etc. 
