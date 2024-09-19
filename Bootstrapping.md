@@ -1,0 +1,19 @@
+## Installing the Toolchains
+A toolchain is a collection of programs which gives us the necessary tools to develop for our custom operating system. This includes a cross-compiler that we'll use to compile the kernel. Since we are developing for our custom operating system, not Linux, we can't use the gcc that is provided through our package manager because it assumes the code will be run on the host. The cross-compiler will have a generic target (i686-elf or x86_86-elf) allowing us to compile software for our custom operating system without the worry of unexpected behavior. 
+
+Use the following commands to download the toolchains for i686 and x86_64 into a directory called toolchains.
+
+```bash
+cd ~
+mkdir toolchains && cd toolchains
+
+mkdir i686-elf-tools && cd i686-elf-tools
+wget https://github.com/lordmilko/i686-elf-tools/releases/download/13.2.0/i686-elf-tools-linux.zip
+unzip i686-elf-tools-linux.zip && rm i686-elf-tools-linux.zip
+
+mkdir ../x86_64-elf-tools && cd ../x86_64-elf-tools
+wget https://github.com/lordmilko/i686-elf-tools/releases/download/13.2.0/x86_64-elf-tools-linux.zip
+unzip x86_64-elf-tools-linux.zip && rm x86_64-elf-tools-linux.zip
+```
+
+
