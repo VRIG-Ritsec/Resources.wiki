@@ -20,7 +20,7 @@ If you are running this in a terminal-only environment (i.e., an SSH session), r
 
 The `-nographic` prevents qemu from opening a display. Otherwise, by default, QEMU will attempt to open up a display that serves as a virtual monitor for your VM. 
 
-## QEMU Features
+## QEMU Debugging
 
 QEMU has many features that we will use throughout this project. One of the main features is debugging via GDB. Through QEMU, we are able to walk through the program step-by-step and potentially debug any errors as well as get introspection into how the CPU is operating. 
 
@@ -28,3 +28,6 @@ To debug your kernel via QEMU, run:
 
 `qemu-system-x86_64 -kernel kernel -nographic -s -S`
 
+The `-s` opens a gdbserver on `localhost:1234` (TCP port 1234) while `-S` does not start your kernel until you tell it to via GDB. Essentially, what is happening here is that
+
+To connect to your 
