@@ -10,13 +10,13 @@ KVM mode works with your CPU directly to create a virtual environment. This leve
 
 To launch a program in QEMU, use the qemu command. All system-mode qemu programs start with `qemu-system-` and all user-mode qemu programs start with `qemu-`. We will be focusing on system-mode. 
 
-Suppose you have developed a kernel program that is in a file called `kernel`. To launch your kernel in QEMU run:
+Suppose you have developed a kernel program which is represented as [kernel file-path here]. To launch your kernel in QEMU run:
 
-`qemu-system-x86_64 -kernel kernel`
+`qemu-system-x86_64 -kernel [kernel file-path here]`
 
 If you are running this in a terminal-only environment (i.e., an SSH session), run:
 
-`qemu-system-x86_64 -kernel kernel -nographic`
+`qemu-system-x86_64 -kernel [kernel file-path here] -nographic`
 
 The `-nographic` prevents qemu from opening a display. Otherwise, by default, QEMU will attempt to open up a display that serves as a virtual monitor for your VM. 
 
@@ -26,8 +26,23 @@ QEMU has many features that we will use throughout this project. One of the main
 
 To debug your kernel via QEMU, run: 
 
-`qemu-system-x86_64 -kernel kernel -nographic -s -S`
+`qemu-system-x86_64 -kernel [kernel file-path here] -nographic -s -S`
 
-The `-s` opens a gdbserver on `localhost:1234` (TCP port 1234) while `-S` does not start your kernel until you tell it to via GDB. Essentially, what is happening here is that
+The `-s` opens a gdbserver on `localhost:1234` (TCP port 1234) while `-S` does not start your kernel until you tell it to via GDB. Essentially, what is happening is that QEMU has begun running your kernel. However, it is waiting for you to connect to QEMU via GDB before it does anything. 
 
-To connect to your 
+To connect GDB to your QEMU instance, run:
+
+`gdb [kernel file-path here]`
+
+This should open up a GDB session that is debugging your kernel.
+
+Once in the gdb session, run:
+
+```
+set architecture i386:x86-64
+target remote :1234
+```
+
+The first command sets the architecture to support both x86-64 and i386. The second command connects to the GDB server on port 1234. 
+
+From here, GDB acts exactly the same as if you were debugging any other program. 
