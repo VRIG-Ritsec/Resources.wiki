@@ -24,4 +24,4 @@ Fuzzing is an automated software testing technique based on sending a program ra
 
 ## SSH
 
-SSH stands for secure shell and can be used to gain shell access to a remote machine running an ssh server. The basic syntax is: ssh user@host. Check out the ssh man pages for more information!
+SSH stands for secure shell and can be used to gain shell access to a remote machine running an ssh server. The basic syntax is: `ssh user@host`. Check out the ssh man pages for more information!
