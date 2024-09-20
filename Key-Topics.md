@@ -20,4 +20,8 @@ Kernel-based Virtual Machine (KVM) is an open source virtualization solution for
 
 ## Fuzzing
 
+Fuzzing is an automated software testing technique based on sending a program random/mutated input and looking for exceptions/crashes. We'll be using LibAFL to fuzz KVM.
+
 ## SSH
+
+SSH stands for secure shell and can be used to gain shell access to a remote machine running an ssh server. The basic syntax is: ssh user@host. Check out the ssh man pages for more information!
