@@ -131,6 +131,10 @@ From here, **Launch Instance** on the lower left hand corner.
 
 ## Setting up Tailscale
 
+Before, we install Tailscale, we must first make an Tailscale account. To do that, go to https://login.tailscale.com/ and create an account (Or login through one of the external providers). Once your are logged in, click **Skip This Introduction** at the bottom. You should end up on a page that looks like this:
+
+![image](https://github.com/user-attachments/assets/aec8ac05-270b-4049-bf36-cfb376543602)
+
 ### Setting up Tailscale on Linux
 
 To install Tailscale, use the guide relevant to your distro here: https://tailscale.com/kb/1031/install-linux
@@ -156,6 +160,7 @@ Toggle the Tailscale option and click Ok. You should be able to launch Tailscale
 Click the icon and in the dropdown, click **Settings**. You should see the following window: 
 
 <img width="588" alt="image" src="https://github.com/user-attachments/assets/4049a937-4602-427c-8e8b-4c17bb4c43ca">
+
 
 
 # Setting up the machine
