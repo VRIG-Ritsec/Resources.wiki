@@ -137,7 +137,11 @@ Note: On MacOS, it is going to say System Extensions blocked. Open up **Settings
 
 <img width="506" alt="image" src="https://github.com/user-attachments/assets/d5982751-b06a-46c0-8e46-79c3b1b4b50e">
 
+Click details, enter your password and you should an option for Tailscale in the pop-up:
 
+<img width="469" alt="image" src="https://github.com/user-attachments/assets/f84f9bed-fb5a-43ee-96f2-6d42fb020f3a">
+
+Toggle the Tailscale option and click Ok. You should be able to launch Tailscale.
 
 
 # Setting up the machine
