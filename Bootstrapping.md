@@ -22,6 +22,11 @@ On the right hand side, click on **Instances**. Once in the Instances page, clic
 
 ![image](https://github.com/user-attachments/assets/a569cb8e-e690-4cd4-8289-5a8ca3089b96)
 
+This should give you a pop-up that looks like this:
+
+![image](https://github.com/user-attachments/assets/7b24a441-217d-42a1-907e-a541a12d2bf0)
+
+
 
 
 # Setting up the machine
