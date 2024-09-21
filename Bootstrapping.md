@@ -153,6 +153,18 @@ To print out the machines on your Tailscale network, put `tailscale status` and 
 
 ### Setting Up Tailscale on Windows
 
+First, go to https://tailscale.com/download and download the version for Windows. Once it is downloaded, install it. 
+
+Once it is installed, it you should see the following in the pop-up on the bottom right corner of your desktop:
+
+![image](https://github.com/user-attachments/assets/9f08fa69-b7c4-4ebf-b0ee-32be0ec68be9)
+
+Click the Tailscale icon. This should open up the Tailscale login page in your browser. Login to Tailscale and hit **Connect**. This will connect you.
+
+To see the connected devices, click the same Tailscale icon in the bottom right corner your Desktop. Hover over Network Devices -> My Devices. This will give you the following:
+
+![image](https://github.com/user-attachments/assets/a887dffa-e325-4e90-bfc0-d969c5133f4b)
+
 
 ### Setting up Tailscale on MacOS
 
@@ -182,7 +194,7 @@ Click **Add Account**. This should open up a window in your browser. Here, log i
 
 <img width="599" alt="image" src="https://github.com/user-attachments/assets/dd5590a7-33f5-4d41-9311-c87a4e02117c">
 
-
+To see the machines connected 
 
 ### Setting Up Tailscale On Your OpenStack machine
 
