@@ -171,6 +171,7 @@ Click **Add Account**. This should open up a window in your browser. Here, log i
 
 <img width="599" alt="image" src="https://github.com/user-attachments/assets/dd5590a7-33f5-4d41-9311-c87a4e02117c">
 
+### Setting Up Tailscale On Your OpenStack machine
 
 
 
