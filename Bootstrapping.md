@@ -135,7 +135,7 @@ Before, we install Tailscale, we must first make an Tailscale account. To do tha
 
 ![image](https://github.com/user-attachments/assets/aec8ac05-270b-4049-bf36-cfb376543602)
 
-From here, follow the guide relevant to your OS below. Once you have finished, read the guide on 
+From here, follow the guide relevant to your OS below. Once you have finished, read the guide on [Setting Up Tailscale on Openstack](https://github.com/VRIG-Ritsec/Resources/wiki/Bootstrapping#setting-up-tailscale-on-your-openstack-machine)
 
 ### Setting up Tailscale on Linux
 
