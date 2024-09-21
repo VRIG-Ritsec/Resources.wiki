@@ -131,8 +131,6 @@ From here, **Launch Instance** on the lower left hand corner.
 
 ## Setting up Tailscale
 
-To connect to our machine, we're going to need to use Tailscale. First, we will need to download on our local machine. To do that, go to https://tailscale.com/download and click download for your OS. Once it is downloaded, install it. Once it is installed, open the Tailscale app. If it asks for any permissions (i.e., adding VPN configurations) click allow. 
-
 ### Setting up Tailscale on Linux
 
 To install Tailscale, use the guide relevant to your distro here: https://tailscale.com/kb/1031/install-linux
@@ -140,6 +138,8 @@ To install Tailscale, use the guide relevant to your distro here: https://tailsc
 ### Setting Up Tailscale on Windows
 
 ### Setting up Tailscale on MacOS
+
+First, go to https://tailscale.com/download and download the version for MacOS. Once it is downloaded, install it. 
 
 Note: On MacOS, it is going to say System Extensions blocked. Open up **Settings** and go to **Privacy and Security**. You should see this box somewhere in the window: 
 
@@ -152,6 +152,10 @@ Click details, enter your password and you should an option for Tailscale in the
 Toggle the Tailscale option and click Ok. You should be able to launch Tailscale. Once you launch Tailscale, you should see the following icon show up on the top bar:
 
 ![image](https://github.com/user-attachments/assets/c9974bd3-011a-461b-b925-3b896334f156)
+
+Click the icon and in the dropdown, click **Settings**. You should see the following window: 
+
+<img width="588" alt="image" src="https://github.com/user-attachments/assets/4049a937-4602-427c-8e8b-4c17bb4c43ca">
 
 
 # Setting up the machine
