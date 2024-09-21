@@ -12,6 +12,29 @@ This should land you at a helpdesk page. At the bottom left corner you should se
 
 Click the + button and create a ticket called "Stack Access". Someone on Ops should get back to you soon with stack credentials.
 
+## Generating an SSH key
+
+Before you set up a machine on OpenStack, you will need to generate an SSH key. 
+
+### Generating and Finding your SSH key on Windows
+
+If you are on windows follow the **Generating SSH keys with OpenSSH** section in the guide here: https://www.purdue.edu/science/scienceit/ssh-keys-windows.html
+
+If you followed the guide correct, you should get something that looks like this:
+
+![image](https://github.com/user-attachments/assets/b281b374-872e-4f87-b68a-b87d3bfe9097)
+
+To find your ssh key on Windows 
+
+### Generating and Finding your SSH key on MacOS/Linux
+
+If you are on Linux/Mac, open a terminal and type in `ssh-keygen` and hit enter. When prompted for input do not type anything, simply hit enter. This should give you something like this:
+
+![image](https://github.com/user-attachments/assets/50fe73ef-3027-47e4-9e82-85f49a628c06)
+
+
+
+
 ## Creating and setting up your OpenStack machine. 
 
 Once you have your credentials go to https://stack.ritsec.cloud/ and login with your new credentials. You should land on a page that looks something like this:
@@ -50,6 +73,22 @@ In the search bar under **Available** search for **l3-large** and click the upwa
 
 ![image](https://github.com/user-attachments/assets/56d74ffa-78d9-4ad3-b1a3-5ee931f57f2d)
 
+From here, click the **Configuration** button on the left sidebar. Here, you will need to place the following text:
+
+```
+#cloud-config
+users:
+  - name: [Your username]
+    groups: sudo
+    shell: /bin/bash
+    sudo: ['ALL=(ALL) NOPASSWD:ALL']
+    plain_text_passwd: [Your password]
+    lock_passwd: false
+    ssh_authorized_keys:
+      - [Your ssh **public** key]
+```
+
+Replace **[Your username]** with a username (vrig is a good username) and replace **[Your password]** with a password. If you do not already have an SSH key you will need to generate it.  
 
 # Setting up the machine
 
