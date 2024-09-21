@@ -135,6 +135,8 @@ Before, we install Tailscale, we must first make an Tailscale account. To do tha
 
 ![image](https://github.com/user-attachments/assets/aec8ac05-270b-4049-bf36-cfb376543602)
 
+From here, follow the guide relevant to your OS below. 
+
 ### Setting up Tailscale on Linux
 
 To install Tailscale, use the guide relevant to your distro here: https://tailscale.com/kb/1031/install-linux
@@ -160,6 +162,15 @@ Toggle the Tailscale option and click Ok. You should be able to launch Tailscale
 Click the icon and in the dropdown, click **Settings**. You should see the following window: 
 
 <img width="588" alt="image" src="https://github.com/user-attachments/assets/4049a937-4602-427c-8e8b-4c17bb4c43ca">
+
+At the top click **Accounts**, this should give you the following window:
+
+<img width="602" alt="image" src="https://github.com/user-attachments/assets/9d7d9066-b936-4136-9f01-0d7dad623728">
+
+Click **Add Account**. This should open up a window in your browser. Here, log in to your Tailscale account (Or simply hit **Connect** if your Tailscale account is already connected). If you did this properly your Tailscale should look like so:
+
+<img width="599" alt="image" src="https://github.com/user-attachments/assets/dd5590a7-33f5-4d41-9311-c87a4e02117c">
+
 
 
 
