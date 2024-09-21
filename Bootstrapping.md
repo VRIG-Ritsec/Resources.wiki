@@ -24,7 +24,6 @@ If you followed the guide correct, you should get something that looks like this
 
 ![image](https://github.com/user-attachments/assets/b281b374-872e-4f87-b68a-b87d3bfe9097)
 
-
 To print out your **SSH Public Key**, type in the following:
 
 ```powershell
@@ -41,7 +40,6 @@ type %HOMEPATH%\.ssh\id_rsa
 If you are on Linux/Mac, open a terminal and type in `ssh-keygen` and hit enter. When prompted for input do not type anything, simply hit enter. This should give you something like this:
 
 ![image](https://github.com/user-attachments/assets/50fe73ef-3027-47e4-9e82-85f49a628c06)
-
 
 To print out your **SSH Public Key**, type in:
 
@@ -93,7 +91,7 @@ In the search bar under **Available** search for **l3-large** and click the upwa
 
 ![image](https://github.com/user-attachments/assets/56d74ffa-78d9-4ad3-b1a3-5ee931f57f2d)
 
-From here, click the **Configuration** button on the left sidebar. Here, you will need to place the following text:
+From here, click the **Configuration** button on the left sidebar. Here, you will need to place the following cloud-config in the **Customization Script** section:
 
 ```
 #cloud-config
@@ -110,7 +108,21 @@ users:
 
 Replace **[Your username]** with a username (vrig is a good username) and replace **[Your password]** with a password. **NOTE YOU WILL NOT BE ABLE TO SEE THESE AGAIN. WRITE THEM DOWN** 
 
-Replace **[Your ssh public key]** with the public key you generated earlier. If you do not remember how to print out your public key, read the guide for your OS in [Generating an SSH Key](https://github.com/VRIG-Ritsec/Resources/wiki/Bootstrapping#generating-an-ssh-key)
+Replace **[Your ssh public key]** with the public key you generated earlier. If you do not remember how to print out your public key, read the guide for your OS in [Generating an SSH Key](https://github.com/VRIG-Ritsec/Resources/wiki/Bootstrapping#generating-an-ssh-key). By the end, your cloud config should look something like this:
+
+```
+#cloud-config
+users:
+  - name: vrig
+    groups: sudo
+    shell: /bin/bash
+    sudo: ['ALL=(ALL) NOPASSWD:ALL']
+    plain_text_passwd: VerySecurePassword
+    lock_passwd: false
+    ssh_authorized_keys:
+      - ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDJ/p7o735D68zkjbEcn2fERmz4IOxzJM8LJ1N0yeqNCRAsgLZSho4iC2n0o37lExXphmfbFWOuJcI0P+UeaZt91wLPCM3WsEvmEncTqW74zkEEjIAO8K2iWOnBIccxUEwote1QI09q6p5Xxcple+CwiCrOk6aRfUtjm4bgU/LgmDhYcbsZfFvVsjyz2M/69Y26zj7m5uSfZ9+mrrhio0/Mf/1FYhOdYHeU0Mu7CjGGU5oh7JG7/l5wq0Li7YkFdqFDdB90Ih/BgnRxaX5vK15IXV3TW1eq05iRvh+tREHQP28ppXX7J7JWojB+4+nE0u/5Lc4Ttvr0QXgTUp975BynA5KGzGYnsr9/9BoIcyGGMx6OHgYYHk4p4tkZzvfFx33LZytCAhZhiK81J2JPcV2mJttgJr+fQVuu0NUh+V7/gaJfKoXdMsJd6yG3FZBZ/gdsniiIFYGe8ySzyyZDUzm3pjmmCV2sU9yUs+26DRfm05mGRLnko5lsZy/JNId8EL0= sharadkhanna@Saurabhs-MBP
+```
+
 
 # Setting up the machine
 
