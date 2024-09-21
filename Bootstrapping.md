@@ -1,6 +1,6 @@
 # OpenStack and creating a machine
 
-This project will be happening on RITSEC's stack. 
+This project will be happening on RITSEC's stack. So, it is important to know how to create a machine. 
 
 ## Creating a OpenStack account
 
