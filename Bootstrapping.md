@@ -110,6 +110,8 @@ users:
 
 Replace **[Your username]** with a username (vrig is a good username) and replace **[Your password]** with a password. **NOTE YOU WILL NOT BE ABLE TO SEE THESE AGAIN. WRITE THEM DOWN** 
 
+Replace **[Your ssh public key]** with the public key you generated earlier. If you do not remember how to print out your public key, read the guide for your OS in [Generating an SSH Key](
+
 # Setting up the machine
 
 ## Installing the Toolchains
