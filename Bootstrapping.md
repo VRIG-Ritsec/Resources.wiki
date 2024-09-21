@@ -10,10 +10,11 @@ This should land you at a helpdesk page. At the bottom left corner you should se
 
 ![image](https://github.com/user-attachments/assets/813de8e7-fc6c-45a7-9176-f6e396c98715)
 
-Click the + sign and create a ticket called "Stack Access". Someone on Ops should get back to you soon with stack credentials.
+Click the + button and create a ticket called "Stack Access". Someone on Ops should get back to you soon with stack credentials.
 
 ## Creating and setting up your OpenStack machine. 
 
+Once you have your credentials go to https://stack.ritsec.cloud/
 
 # Setting up the machine
 
