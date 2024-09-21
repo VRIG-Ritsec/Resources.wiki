@@ -135,7 +135,7 @@ Before, we install Tailscale, we must first make an Tailscale account. To do tha
 
 ![image](https://github.com/user-attachments/assets/aec8ac05-270b-4049-bf36-cfb376543602)
 
-From here, follow the guide relevant to your OS below. 
+From here, follow the guide relevant to your OS below. Once you have finished, read the guide on 
 
 ### Setting up Tailscale on Linux
 
@@ -205,6 +205,23 @@ If you click on one of the options, it will copy the IP of that machine to your 
 
 After you have set up Tailscale on your local machine, you will need to set it up on your OpenStack machine. 
 
+To do this, go back to OpenStack and go to the Instances. You should see something like this:
+
+![image](https://github.com/user-attachments/assets/36493a18-a5ed-4f31-926a-ff348842e9c8)
+
+Click on your Instance name (In my case, I would click on **vrig**). This should take you to a page that looks like so:
+
+![image](https://github.com/user-attachments/assets/c726274a-fe72-4da2-8ba3-f83bcfda412f)
+
+Click on the console tab. You should see something that looks like the following:
+
+![image](https://github.com/user-attachments/assets/4f9a3dc5-5d78-4dc1-9f3b-f1e08ad501d6)
+
+In the terminal, type the username you used in your config and the password you used in your config. Note that on Linux when you are typing a password, it will not show up. If you successfully log in, you should get something that looks like this:
+
+![image](https://github.com/user-attachments/assets/e9d79bea-147f-4b66-a056-964e3db6cf4c)
+
+From here, we need to install 
 
 # Setting up the machine
 
