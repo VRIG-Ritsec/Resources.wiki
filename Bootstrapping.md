@@ -131,6 +131,7 @@ From here, **Launch Instance** on the lower left hand corner.
 
 ## Setting up Tailscale
 
+To connect to our machine, we're going to need to use Tailscale. 
 
 
 # Setting up the machine
