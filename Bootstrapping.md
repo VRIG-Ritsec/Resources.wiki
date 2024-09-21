@@ -135,11 +135,11 @@ Before, we install Tailscale, we must first make an Tailscale account. To do tha
 
 ![image](https://github.com/user-attachments/assets/aec8ac05-270b-4049-bf36-cfb376543602)
 
-From here, follow the guide relevant to your OS below. Once you have finished, read the guide on [Setting Up Tailscale on Openstack](https://github.com/VRIG-Ritsec/Resources/wiki/Bootstrapping#setting-up-tailscale-on-your-openstack-machine)
+From here, follow the guide relevant to your OS below. Once you have finished, read the guide on [Setting Up Tailscale on OpenStack](https://github.com/VRIG-Ritsec/Resources/wiki/Bootstrapping#setting-up-tailscale-on-your-openstack-machine)
 
 ### Setting up Tailscale on Linux
 
-To install Tailscale, use the guide relevant to your distro here: https://tailscale.com/kb/1031/install-linux.  
+To install Tailscale, run `curl -fsSL https://tailscale.com/install.sh | sh` in your terminal. 
 
 Once you install Tailscale on your machine, run `sudo tailscale up`. This should give you something like this:
 
@@ -221,7 +221,7 @@ In the terminal, type the username you used in your config and the password you 
 
 ![image](https://github.com/user-attachments/assets/e9d79bea-147f-4b66-a056-964e3db6cf4c)
 
-From here, we need to install 
+From here, we need to install Tailscale. To install tailscale, type in the following command: 
 
 # Setting up the machine
 
