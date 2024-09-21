@@ -34,6 +34,10 @@ After you have filled out **Instance Name**, click **Source** on the left sideba
 
 Here, change **Delete Volume on Instance Delete** to **Yes**. Set **Volume Size (GB)** to **100**
 
+In the search field under **Available**, search for **UbuntuJammy2204_new** and click the upward arrow to the right of the name:
+
+![image](https://github.com/user-attachments/assets/cce588ed-91c0-4c0e-8a9f-0519d2e5cc8b)
+
 
 # Setting up the machine
 
