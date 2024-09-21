@@ -14,7 +14,15 @@ Click the + button and create a ticket called "Stack Access". Someone on Ops sho
 
 ## Creating and setting up your OpenStack machine. 
 
-Once you have your credentials go to https://stack.ritsec.cloud/ and login with your new credentials. 
+Once you have your credentials go to https://stack.ritsec.cloud/ and login with your new credentials. You should land on a page that looks something like this:
+
+![image](https://github.com/user-attachments/assets/8439ccee-bb72-44d1-925d-452566205585)
+
+On the right hand side, click on **Instances**. Once in the Instances page, click **Launch Instance** on the far left side:
+
+![image](https://github.com/user-attachments/assets/a569cb8e-e690-4cd4-8289-5a8ca3089b96)
+
+
 
 # Setting up the machine
 
