@@ -108,7 +108,7 @@ users:
       - [Your ssh **public** key]
 ```
 
-Replace **[Your username]** with a username (vrig is a good username) and replace **[Your password]** with a password. 
+Replace **[Your username]** with a username (vrig is a good username) and replace **[Your password]** with a password. **NOTE YOU WILL NOT BE ABLE TO SEE THESE AGAIN. WRITE THEM DOWN** 
 
 # Setting up the machine
 
