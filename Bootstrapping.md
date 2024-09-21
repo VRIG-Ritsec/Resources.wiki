@@ -165,6 +165,7 @@ To see the connected devices, click the same Tailscale icon in the bottom right 
 
 ![image](https://github.com/user-attachments/assets/a887dffa-e325-4e90-bfc0-d969c5133f4b)
 
+If you click one of the options, it will copy the IP address of that machine to your clipboard. 
 
 ### Setting up Tailscale on MacOS
 
@@ -194,7 +195,11 @@ Click **Add Account**. This should open up a window in your browser. Here, log i
 
 <img width="599" alt="image" src="https://github.com/user-attachments/assets/dd5590a7-33f5-4d41-9311-c87a4e02117c">
 
-To see the machines connected 
+To see the machines connected, click the Tailscale icon in the top bar and hover over **Network Devices** and then **My Devices**. This should give you something that looks like this:
+
+![image](https://github.com/user-attachments/assets/97470b32-0328-420b-b6c8-c50989cad742)
+
+If you click on one of the options, it will copy the IP of that machine to your clipboard. 
 
 ### Setting Up Tailscale On Your OpenStack machine
 
