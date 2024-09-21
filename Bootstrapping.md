@@ -221,7 +221,11 @@ In the terminal, type the username you used in your config and the password you 
 
 ![image](https://github.com/user-attachments/assets/e9d79bea-147f-4b66-a056-964e3db6cf4c)
 
-From here, we need to install Tailscale. To install tailscale, type in the following command: 
+From here, we need to install Tailscale. To install tailscale, type in `curl -fsSL https://tailscale.com/install.sh | sh` and hit enter. Note that OpenStack does not support copy-pasting so you will need to type it in manually. If you were successful, you should see the following once the command completes:
+
+![image](https://github.com/user-attachments/assets/761a7ef0-6e46-4176-beed-ecb45681baa0)
+
+From here, type in `sudo tailscale up` and hit enter
 
 # Setting up the machine
 
