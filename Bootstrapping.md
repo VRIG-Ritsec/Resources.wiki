@@ -139,7 +139,7 @@ From here, follow the guide relevant to your OS below.
 
 ### Setting up Tailscale on Linux
 
-To install Tailscale, use the guide relevant to your distro here: https://tailscale.com/kb/1031/install-linux
+To install Tailscale, use the guide relevant to your distro here: https://tailscale.com/kb/1031/install-linux.  For this example
 
 ### Setting Up Tailscale on Windows
 
