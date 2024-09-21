@@ -139,9 +139,20 @@ From here, follow the guide relevant to your OS below.
 
 ### Setting up Tailscale on Linux
 
-To install Tailscale, use the guide relevant to your distro here: https://tailscale.com/kb/1031/install-linux.  For this example
+To install Tailscale, use the guide relevant to your distro here: https://tailscale.com/kb/1031/install-linux.  
+
+Once you install Tailscale on your machine, run `sudo tailscale up`. This should give you something like this:
+
+![image](https://github.com/user-attachments/assets/35a0963b-8ec6-47ae-94b2-711c162a9ac4)
+
+Put that link into your browser and log in to your account. Once you have logged in, hit **Connect**
+
+To print out the machines on your Tailscale network, put `tailscale status` and this should give you something like this:
+
+![image](https://github.com/user-attachments/assets/3ca44526-514a-45a2-bb65-fa6e347e605d)
 
 ### Setting Up Tailscale on Windows
+
 
 ### Setting up Tailscale on MacOS
 
@@ -171,8 +182,11 @@ Click **Add Account**. This should open up a window in your browser. Here, log i
 
 <img width="599" alt="image" src="https://github.com/user-attachments/assets/dd5590a7-33f5-4d41-9311-c87a4e02117c">
 
+
+
 ### Setting Up Tailscale On Your OpenStack machine
 
+After you have set up Tailscale on your local machine, you will need to set it up on your OpenStack machine. 
 
 
 # Setting up the machine
