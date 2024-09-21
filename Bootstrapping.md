@@ -24,8 +24,18 @@ If you followed the guide correct, you should get something that looks like this
 
 ![image](https://github.com/user-attachments/assets/b281b374-872e-4f87-b68a-b87d3bfe9097)
 
-To find your ssh key on Windows 
 
+To print out your **SSH Public Key**, type in the following:
+
+```powershell
+type %HOMEPATH%\.ssh\id_rsa.pub
+```
+
+To print out your **SSH Private Key** type in the following:
+
+```powershell
+type %HOMEPATH%\.ssh\id_rsa
+```
 ### Generating and Finding your SSH key on MacOS/Linux
 
 If you are on Linux/Mac, open a terminal and type in `ssh-keygen` and hit enter. When prompted for input do not type anything, simply hit enter. This should give you something like this:
@@ -33,7 +43,17 @@ If you are on Linux/Mac, open a terminal and type in `ssh-keygen` and hit enter.
 ![image](https://github.com/user-attachments/assets/50fe73ef-3027-47e4-9e82-85f49a628c06)
 
 
+To print out your **SSH Public Key**, type in:
 
+```
+cat ~/.ssh/id_rsa.pub
+```
+
+To print out your **SSH Private Key**,
+
+```
+cat ~/.ssh/id_rsa
+```
 
 ## Creating and setting up your OpenStack machine. 
 
