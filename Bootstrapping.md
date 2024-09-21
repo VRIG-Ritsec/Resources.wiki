@@ -14,7 +14,7 @@ Click the + button and create a ticket called "Stack Access". Someone on Ops sho
 
 ## Creating and setting up your OpenStack machine. 
 
-Once you have your credentials go to https://stack.ritsec.cloud/
+Once you have your credentials go to https://stack.ritsec.cloud/ and login with your new credentials. 
 
 # Setting up the machine
 
