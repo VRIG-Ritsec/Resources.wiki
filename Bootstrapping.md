@@ -137,8 +137,6 @@ To connect to our machine, we're going to need to use Tailscale. First, we will 
 
 To install Tailscale, use the guide relevant to your distro here: https://tailscale.com/kb/1031/install-linux
 
-
-
 ### Setting Up Tailscale on Windows
 
 ### Setting up Tailscale on MacOS
@@ -151,7 +149,9 @@ Click details, enter your password and you should an option for Tailscale in the
 
 <img width="469" alt="image" src="https://github.com/user-attachments/assets/f84f9bed-fb5a-43ee-96f2-6d42fb020f3a">
 
-Toggle the Tailscale option and click Ok. You should be able to launch Tailscale.
+Toggle the Tailscale option and click Ok. You should be able to launch Tailscale. Once you launch Tailscale, you should see the following icon show up on the top bar:
+
+![image](https://github.com/user-attachments/assets/c9974bd3-011a-461b-b925-3b896334f156)
 
 
 # Setting up the machine
