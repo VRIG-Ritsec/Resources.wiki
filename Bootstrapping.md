@@ -38,6 +38,18 @@ In the search field under **Available**, search for **UbuntuJammy2204_new** and 
 
 ![image](https://github.com/user-attachments/assets/cce588ed-91c0-4c0e-8a9f-0519d2e5cc8b)
 
+By the end, your **Source** window should look like as follows:
+
+![image](https://github.com/user-attachments/assets/3de75b4b-be11-4400-9504-3e4ff6ec7c92)
+
+Then, click on the **Flavor** button on the left sidebar. This should give you a window that looks like so:
+
+![image](https://github.com/user-attachments/assets/9993eed4-4d5c-447c-a3f6-f1ae1b75acf1)
+
+In the search bar under **Available** search for **l3-large** and click the upward arrow to the right of the name. Once you have done that your window should look similar to the following:
+
+![image](https://github.com/user-attachments/assets/56d74ffa-78d9-4ad3-b1a3-5ee931f57f2d)
+
 
 # Setting up the machine
 
