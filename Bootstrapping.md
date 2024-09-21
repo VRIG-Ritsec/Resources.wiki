@@ -6,7 +6,13 @@ This project will be happening on RITSEC's stack.
 
 Begin by getting an openstack account (If you do not have one already). To do this, go to https://help.ritsec.cloud/ and click **Sign-In With Google**. From here, sign in with your RIT account. 
 
-This should land you
+This should land you at a helpdesk page. At the bottom left corner you should see something that looks like this (The S will have your RIT account's profile picture):
+
+![image](https://github.com/user-attachments/assets/813de8e7-fc6c-45a7-9176-f6e396c98715)
+
+Click the + sign and create a ticket called "Stack Access". Someone on Ops should get back to you soon with stack credentials.
+
+## Creating and setting up your OpenStack machine. 
 
 
 # Setting up the machine
