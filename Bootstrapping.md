@@ -26,9 +26,13 @@ This should give you a pop-up that looks like this (Your project name should be 
 
 ![image](https://github.com/user-attachments/assets/7b24a441-217d-42a1-907e-a541a12d2bf0)
 
-Under **Instance Name** put in anything you choose (VRIG is a good name)
+Under **Instance Name** put in anything you choose (VRIG is a good name). Feel free to put a description, but it is not required. Do not change anything else
 
+After you have filled out **Instance Name**, click **Source** on the left sidebar. This should give you a window that looks like this:
 
+![image](https://github.com/user-attachments/assets/67d46ffb-8029-45da-8a7d-fadd8baf4336)
+
+Here, change **Delete Volume on Instance Delete** to **Yes**. Set **Volume Size (GB)** to **100**
 
 
 # Setting up the machine
