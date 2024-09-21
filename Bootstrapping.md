@@ -133,6 +133,16 @@ From here, **Launch Instance** on the lower left hand corner.
 
 To connect to our machine, we're going to need to use Tailscale. First, we will need to download on our local machine. To do that, go to https://tailscale.com/download and click download for your OS. Once it is downloaded, install it. Once it is installed, open the Tailscale app. If it asks for any permissions (i.e., adding VPN configurations) click allow. 
 
+### Setting up Tailscale on Linux
+
+To install Tailscale, use the guide relevant to your distro here: https://tailscale.com/kb/1031/install-linux
+
+
+
+### Setting Up Tailscale on Windows
+
+### Setting up Tailscale on MacOS
+
 Note: On MacOS, it is going to say System Extensions blocked. Open up **Settings** and go to **Privacy and Security**. You should see this box somewhere in the window: 
 
 <img width="506" alt="image" src="https://github.com/user-attachments/assets/d5982751-b06a-46c0-8e46-79c3b1b4b50e">
