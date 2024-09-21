@@ -123,6 +123,15 @@ users:
       - ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDJ/p7o735D68zkjbEcn2fERmz4IOxzJM8LJ1N0yeqNCRAsgLZSho4iC2n0o37lExXphmfbFWOuJcI0P+UeaZt91wLPCM3WsEvmEncTqW74zkEEjIAO8K2iWOnBIccxUEwote1QI09q6p5Xxcple+CwiCrOk6aRfUtjm4bgU/LgmDhYcbsZfFvVsjyz2M/69Y26zj7m5uSfZ9+mrrhio0/Mf/1FYhOdYHeU0Mu7CjGGU5oh7JG7/l5wq0Li7YkFdqFDdB90Ih/BgnRxaX5vK15IXV3TW1eq05iRvh+tREHQP28ppXX7J7JWojB+4+nE0u/5Lc4Ttvr0QXgTUp975BynA5KGzGYnsr9/9BoIcyGGMx6OHgYYHk4p4tkZzvfFx33LZytCAhZhiK81J2JPcV2mJttgJr+fQVuu0NUh+V7/gaJfKoXdMsJd6yG3FZBZ/gdsniiIFYGe8ySzyyZDUzm3pjmmCV2sU9yUs+26DRfm05mGRLnko5lsZy/JNId8EL0= sharadkhanna@Saurabhs-MBP
 ```
 
+The configuration window on OpenStack should look something like this:
+
+![image](https://github.com/user-attachments/assets/98343455-9edc-4fd0-b6ae-6a31cea6769f)
+
+From here, **Launch Instance** on the lower left hand corner.
+
+## Setting up Tailscale
+
+
 
 # Setting up the machine
 
