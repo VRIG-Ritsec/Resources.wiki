@@ -247,7 +247,7 @@ To SSH to your machine on **Linux/MacOS**, use the following command in your ter
 ssh -i ~/.ssh/id_rsa [username]@[ip]
 ```
 
-where [username] is replaced with the username you used in your cloud-config and [ip] is replaced with the ip address of your machine . For example, I would use `ssh -i ~/ssh/id_rsa mineo333@100.117.247.113`
+where [username] is replaced with the username you used in your cloud-config and [ip] is replaced with the ip address of your machine . For example, I would use `ssh -i ~/.ssh/id_rsa mineo333@100.117.247.113`
 
 To SSH to your machine on **Windows**, use the following command in your terminal:
 
