@@ -243,7 +243,7 @@ Copy the IP for your machine. In my case, my machine is called vrig and its IP i
 
 To SSH to your machine on **Linux/MacOS**, use the following command in your terminal:
 
-```
+```bash
 ssh -i ~/.ssh/id_rsa [username]@[ip]
 ```
 
@@ -251,7 +251,7 @@ where [username] is replaced with the username you used in your cloud-config and
 
 To SSH to your machine on **Windows**, use the following command in your terminal:
 
-```
+```powershell
 ssh -i %HOMEPATH%\.ssh\id_rsa [username]@[ip]
 ```
 
@@ -261,6 +261,8 @@ If the ssh command works, you should see something like this:
 
 <img width="847" alt="image" src="https://github.com/user-attachments/assets/baba41e2-36cc-4623-a159-af287f90acf9">
 
+With this command, you can now access a terminal on your OpenStack machine. This is functionally the same as the Console tab on OpenStack but is a lot better as you can scroll through past output as well as copy paste commands.
+
 # Setting up the machine
 
 At this point you should be able to SSH into the machine.
@@ -269,7 +271,7 @@ At this point you should be able to SSH into the machine.
 
 First we must install the necessary packages. To do that run the following commands:
 
-```
+```bash
 sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install -y git fakeroot build-essential ncurses-dev xz-utils libssl-dev bc flex libelf-dev bison qemu-system-x86 gdb unzip nasm
