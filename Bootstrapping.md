@@ -83,7 +83,7 @@ By the end, your **Source** window should look like as follows:
 
 ![image](https://github.com/user-attachments/assets/3de75b4b-be11-4400-9504-3e4ff6ec7c92)
 
-Then, click on the **Flavor** button on the left sidebar. This should give you a window that looks like so:
+Then, click on the **Flavor** button on the left sidebar. This should give you the following window:
 
 ![image](https://github.com/user-attachments/assets/9993eed4-4d5c-447c-a3f6-f1ae1b75acf1)
 
@@ -191,7 +191,7 @@ At the top click **Accounts**, this should give you the following window:
 
 <img width="602" alt="image" src="https://github.com/user-attachments/assets/9d7d9066-b936-4136-9f01-0d7dad623728">
 
-Click **Add Account**. This should open up a window in your browser. Here, log in to your Tailscale account (Or simply hit **Connect** if your Tailscale account is already connected). If you did this properly your Tailscale should look like so:
+Click **Add Account**. This should open up a window in your browser. Here, log in to your Tailscale account (Or simply hit **Connect** if your Tailscale account is already connected). If you did this properly your Tailscale should look like this:
 
 <img width="599" alt="image" src="https://github.com/user-attachments/assets/dd5590a7-33f5-4d41-9311-c87a4e02117c">
 
@@ -209,7 +209,7 @@ To do this, go back to OpenStack and go to the Instances. You should see somethi
 
 ![image](https://github.com/user-attachments/assets/36493a18-a5ed-4f31-926a-ff348842e9c8)
 
-Click on your Instance name (In my case, I would click on **vrig**). This should take you to a page that looks like so:
+Click on your Instance name (In my case, I would click on **vrig**). This should take you to a page that looks like this:
 
 ![image](https://github.com/user-attachments/assets/c726274a-fe72-4da2-8ba3-f83bcfda412f)
 
@@ -315,10 +315,31 @@ In the search bar, look up **Remote - SSH** and install it. The extension looks 
 
 <img width="1053" alt="image" src="https://github.com/user-attachments/assets/7c378456-18e6-48d9-b83c-2168a7e0c6de">
 
-Once you install the extension, you should see a new icon on the sidebar that look like so:
+Once you install the extension, you should see a new icon on the sidebar:
 
 <img width="1123" alt="image" src="https://github.com/user-attachments/assets/f1c07cc1-8afe-4c10-863c-3e63bf649a0f">
 
+Go to the new tab and hit the + sign shown below:
+
+![image](https://github.com/user-attachments/assets/9a1a4973-2628-43c2-9d4a-9f01e4749a3b)
+
+Once you click it, you should see a pop up textbox labeled **Enter SSH Connection Command**. Type in your SSH command you used to SSH into your OpenStack machine earlier and hit enter. For example, I would type in `ssh -i ~/.ssh/id_rsa mineo333@100.117.247.113`. 
+
+When it asks you to select a configuration file to update, simply hit enter. If you relaunch VSCode, you should now see a new remote. To login to that new remote, hover over it and click the button labeled below:
+
+<img width="295" alt="image" src="https://github.com/user-attachments/assets/decaf37f-cab9-4ecc-be15-5872d2d0e049">
+
+This will open a new window that is connected to your OpenStack machine. If you go to File->Open File, it will open up a drop-down:
+
+<img width="728" alt="image" src="https://github.com/user-attachments/assets/3e10d190-aea8-4ceb-8378-23e67bf70504">
+
+Simply hit **Ok** and it will give you access to all your files in your home directory. You will also have a new entry under your remote:
+
+<img width="244" alt="image" src="https://github.com/user-attachments/assets/104fd046-8e82-483e-8c2b-c60a68641f63">
+
+If you click the connect in a new window button as shown below, it will directly open you to your home directory:
+
+<img width="218" alt="image" src="https://github.com/user-attachments/assets/f472ef1a-57cf-4748-a106-88930d1fe31b">
 
 
 ## Compiling the Kernel
