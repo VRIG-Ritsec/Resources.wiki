@@ -307,9 +307,18 @@ To edit our OS code, we will be using VSCode (Or you can use nano/vim/nvim/whate
 
 First download VSCode here: https://code.visualstudio.com/Download
 
-Then, once VSCode is installed open it up and go to the extensions tab as seen below:
+Then, once VSCode is installed open it up and go to the Extensions tab as seen below:
 
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/6f420bd0-b602-4491-89c0-60153ea6052a">
+
+In the search bar, look up **Remote - SSH** and install it. The extension looks something like this:
+
+<img width="1053" alt="image" src="https://github.com/user-attachments/assets/7c378456-18e6-48d9-b83c-2168a7e0c6de">
+
+Once you install the extension, you should see a new icon on the sidebar that look like so:
+
+<img width="1123" alt="image" src="https://github.com/user-attachments/assets/f1c07cc1-8afe-4c10-863c-3e63bf649a0f">
+
 
 
 ## Compiling the Kernel
