@@ -272,8 +272,14 @@ First we must install the necessary packages. To do that run the following comma
 ```
 sudo apt-get update
 sudo apt-get upgrade
-sudo apt-get install git fakeroot build-essential ncurses-dev xz-utils libssl-dev bc flex libelf-dev bison qemu-system-x86
+sudo apt-get install -y git fakeroot build-essential ncurses-dev xz-utils libssl-dev bc flex libelf-dev bison qemu-system-x86 gdb unzip nasm
 ```
+
+Note that if you see a screen like this:
+
+<img width="662" alt="image" src="https://github.com/user-attachments/assets/909bede2-4d2e-4627-8931-a3ac1a617d84">
+
+Do not modify anything. Simply hit enter
 
 ## Installing the Toolchains
 A toolchain is a collection of programs which gives us the necessary tools to develop for our custom operating system. This includes a cross-compiler that we'll use to compile the kernel. Since we are developing for our custom operating system, not Linux, we can't use the gcc that is provided through our package manager because it assumes the code will be run on the host. The cross-compiler will have a generic target (i686-elf or x86_86-elf) allowing us to compile software for our custom operating system without the worry of unexpected behavior. 
@@ -296,16 +302,25 @@ unzip x86_64-elf-tools-linux.zip && rm x86_64-elf-tools-linux.zip
 ## Compiling the Kernel
 Source for the kernel can be found [here](https://github.com/VRIG-Ritsec/os). Run the following commands to get started:
 ```bash
+cd ~
 git clone https://github.com/VRIG-Ritsec/os.git
 cd os
 ```
 
-If you didn't download the toolchains into your home directory, modify the path in the Makefile for `i686-elf-gcc` or `x86_64-elf-gcc` to where you downloaded the toolchains. 
+If you didn't download the toolchains into your home directory or use the commands above, modify the path in the Makefile for `i686-elf-gcc` or `x86_64-elf-gcc` to where you downloaded the toolchains. 
 
 Otherwise, to compile the kernel simply run:
 ```bash
 make
 ``` 
+
+## Setting up GDB 
+
+GDB on its own is not the best experience. So, there are extensions of GDB that make it much easier to use. The one we will be using is GEF. To install GEF run on the OpenStack machine:
+
+```bash
+bash -c "$(curl -fsSL https://gef.blah.cat/sh)"
+```
 
 ## Debugging the kernel with QEMU
 For development purposes, we will be running our kernel using QEMU. Provided is a script called `start_kernel.sh` which runs the QEMU command to start our kernel. In order to use gdb, we provide the -s and -S options. The -s options makes QEMU listen on TCP port 1234 for an incoming connection from gdb and -S will make QEMU not start the guest until it's told to from gdb.
@@ -315,8 +330,9 @@ To start the kernel, run:
 ./start_kernel.sh
 ``` 
 
-QEMU will wait for a gdb connection. So, in a separate terminal, run:
+QEMU will wait for a gdb connection. So, open up a new terminal, ssh to your OpenStack machine and run the following commands:
 ```bash
+cd ~/os
 gdb -x gdb.sh kernel
 ```
 The -x option executes gdb commands from a file. In our case, `gdb.sh` sets our architecture to `i386:x86-64`, connects to QEMU and sets a hardware-assisted breakpoint on `_start`.
