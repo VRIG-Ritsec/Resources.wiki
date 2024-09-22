@@ -239,7 +239,23 @@ To connect to your OpenStack machine over SSH, go to https://login.tailscale.com
 
 ![image](https://github.com/user-attachments/assets/279a8b6f-31a9-4f51-961f-cebe2e7c960f)
 
- 
+Copy the IP for your machine. In my case, my machine is called vrig and its IP is 100.117.247.113. 
+
+To SSH to your machine on **Linux/MacOS**, use the following command in your terminal:
+
+```
+ssh -i ~/.ssh/id_rsa [username]@[ip]
+```
+
+where [username] is replaced with the username you used in your cloud-config and [ip] is replaced with the ip address of your machine . For example, I would use `ssh -i ~/ssh/id_rsa mineo333@100.117.247.113`
+
+To SSH to your machine on **Windows**, use the following command in your terminal:
+
+```
+ssh -i %HOMEPATH%\.ssh\id_rsa [username]@[ip]
+```
+
+where [username] is replaced with the username you used in your cloud-config and [ip] is replaced with your ip address. For example, I would use `ssh -i %HOMEPATH%\.ssh\id_rsa mineo333@100.117.247.113`
 
 # Setting up the machine
 
