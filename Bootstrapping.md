@@ -383,7 +383,14 @@ gdb -x gdb.sh kernel
 ```
 The -x option executes gdb commands from a file. In our case, `gdb.sh` sets our architecture to `i386:x86-64`, connects to QEMU and sets a hardware-assisted breakpoint on `_start`.
 
-You can now use gdb normally. To launch the kernel, type `c`:
+You can now use gdb normally. In the GDB shell, type in:
 ```bash
-(gdb) c
+hbreak _start
+c
 ```
+
+If everything worked, properly then you should get something that looks like this:
+
+<img width="1056" alt="image" src="https://github.com/user-attachments/assets/5d90f57f-a958-48bc-9519-53d2dff44cd9">
+
+(This will look different if you are using pwndbg)
