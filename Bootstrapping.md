@@ -301,6 +301,17 @@ wget https://github.com/lordmilko/i686-elf-tools/releases/download/13.2.0/x86_64
 unzip x86_64-elf-tools-linux.zip && rm x86_64-elf-tools-linux.zip
 ```
 
+## Setting up VSCode
+
+To edit our OS code, we will be using VSCode (Or you can use nano/vim/nvim/whatever). 
+
+First download VSCode here: https://code.visualstudio.com/Download
+
+Then, once VSCode is installed open it up and go to the extensions tab as seen below:
+
+<img width="1512" alt="image" src="https://github.com/user-attachments/assets/6f420bd0-b602-4491-89c0-60153ea6052a">
+
+
 ## Compiling the Kernel
 Source for the kernel can be found [here](https://github.com/VRIG-Ritsec/os). Run the following commands to get started:
 ```bash
