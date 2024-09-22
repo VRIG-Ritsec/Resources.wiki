@@ -225,7 +225,21 @@ From here, we need to install Tailscale. To install tailscale, type in `curl -fs
 
 ![image](https://github.com/user-attachments/assets/761a7ef0-6e46-4176-beed-ecb45681baa0)
 
-From here, type in `sudo tailscale up` and hit enter
+From here, type in `sudo tailscale up` and hit enter. You should see something like this:
+
+![image](https://github.com/user-attachments/assets/141fd140-90d9-4b6a-917f-09d2c8179c96)
+
+Go to the link into your browser. Once again, OpenStack does not support copy-pasting. Once again, log in to your Tailscale account and click connect. 
+
+From here, you can now connect to your OpenStack machine 
+
+### Connecting to your OpenStack machine over SSH
+
+To connect to your OpenStack machine over SSH, go to https://login.tailscale.com/admin/machines. You should see something like this:
+
+![image](https://github.com/user-attachments/assets/279a8b6f-31a9-4f51-961f-cebe2e7c960f)
+
+ 
 
 # Setting up the machine
 
