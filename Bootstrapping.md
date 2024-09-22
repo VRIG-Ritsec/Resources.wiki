@@ -324,6 +324,10 @@ GDB on its own is not the best experience. So, there are extensions of GDB that 
 bash -c "$(curl -fsSL https://gef.blah.cat/sh)"
 ```
 
+Now, next time you open up GDB, you should get something that looks like this:
+<img width="903" alt="image" src="https://github.com/user-attachments/assets/7198ed16-c2f0-4b73-8fa8-8d0715730cd9">
+
+
 ## Debugging the kernel with QEMU
 For development purposes, we will be running our kernel using QEMU. Provided is a script called `start_kernel.sh` which runs the QEMU command to start our kernel. In order to use gdb, we provide the -s and -S options. The -s options makes QEMU listen on TCP port 1234 for an incoming connection from gdb and -S will make QEMU not start the guest until it's told to from gdb.
 
