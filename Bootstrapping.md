@@ -263,7 +263,17 @@ If the ssh command works, you should see something like this:
 
 # Setting up the machine
 
-At this point you should be able to SSH into the machine
+At this point you should be able to SSH into the machine.
+
+## Installing the Necessary Packages
+
+First we must install the necessary packages. To do that run the following commands:
+
+```
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install git fakeroot build-essential ncurses-dev xz-utils libssl-dev bc flex libelf-dev bison qemu-system-x86
+```
 
 ## Installing the Toolchains
 A toolchain is a collection of programs which gives us the necessary tools to develop for our custom operating system. This includes a cross-compiler that we'll use to compile the kernel. Since we are developing for our custom operating system, not Linux, we can't use the gcc that is provided through our package manager because it assumes the code will be run on the host. The cross-compiler will have a generic target (i686-elf or x86_86-elf) allowing us to compile software for our custom operating system without the worry of unexpected behavior. 
