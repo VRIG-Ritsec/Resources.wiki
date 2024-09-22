@@ -371,8 +371,9 @@ Now, next time you open up GDB, you should get something that looks like this:
 ## Debugging the kernel with QEMU
 For development purposes, we will be running our kernel using QEMU. Provided is a script called `start_kernel.sh` which runs the QEMU command to start our kernel. In order to use gdb, we provide the -s and -S options. The -s options makes QEMU listen on TCP port 1234 for an incoming connection from gdb and -S will make QEMU not start the guest until it's told to from gdb.
 
-To start the kernel, run:
+To start the kernel, run the following on your OpenStack machine:
 ```bash
+cd ~/os
 ./start_kernel.sh
 ``` 
 
