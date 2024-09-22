@@ -257,7 +257,13 @@ ssh -i %HOMEPATH%\.ssh\id_rsa [username]@[ip]
 
 where [username] is replaced with the username you used in your cloud-config and [ip] is replaced with your ip address. For example, I would use `ssh -i %HOMEPATH%\.ssh\id_rsa mineo333@100.117.247.113`
 
+If the ssh command works, you should see something like this:
+
+<img width="847" alt="image" src="https://github.com/user-attachments/assets/baba41e2-36cc-4623-a159-af287f90acf9">
+
 # Setting up the machine
+
+At this point you should be able to SSH into the machine
 
 ## Installing the Toolchains
 A toolchain is a collection of programs which gives us the necessary tools to develop for our custom operating system. This includes a cross-compiler that we'll use to compile the kernel. Since we are developing for our custom operating system, not Linux, we can't use the gcc that is provided through our package manager because it assumes the code will be run on the host. The cross-compiler will have a generic target (i686-elf or x86_86-elf) allowing us to compile software for our custom operating system without the worry of unexpected behavior. 
