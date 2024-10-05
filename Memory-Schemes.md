@@ -10,7 +10,9 @@ The main issue with this scheme arises when you start to have multiple processes
 
 The first solution to this scheme is segmentation. Segmentation involves defining a base and a limit for each process that defines what they can access. If a process accesses outside its segment, it is delivered a general-protection (#GP) fault that kills it.
 
-In the previous scheme, if process A exists between the range `0x0..0xff` then its `base` would be `0x0` and its limit would be `0xff`. Likewise, if process B exists between the range `0x100..0x1ff`
+In the previous scheme, if process A exists between the range `0x0..0xff` then its `base` would be `0x0` and its limit would be `0xff`. Likewise, if process B exists between the range `0x100..0x1ff` then its base would be `0x100` and its limit would be `0xff`. The valid access range for a segment would be `base..base+limit` as an inclusive range. 
+
+
 
 # Virtual Memory/Paging
 
