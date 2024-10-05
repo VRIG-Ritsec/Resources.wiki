@@ -12,9 +12,11 @@ The first solution to this scheme is segmentation. Segmentation involves definin
 
 In the previous scheme, if process A exists between the range `0x0..0xff` then its `base` would be `0x0` and its limit would be `0xff`. Likewise, if process B exists between the range `0x100..0x1ff` then its base would be `0x100` and its limit would be `0xff`. The valid access range for a segment would be `base..base+limit` as an inclusive range. 
 
+The main issue with segmentation arises with fragmentation. 
 
+Consider we have our 1024 (0x400) bytes of memory with process A occupying `0x0..0xff`, process B occupying `0x100..0x17f`, process C occupying `0x200..0x2ff` and process D occupying `0x300..0x37f`. Suppose we want to introduce some process E that needs `0x100` **contiguous** bytes. In this scheme of segmentation, this is not possible. Even though we have `0x100` bytes of memory total remaining on our system (`0x180..0x1ff` and `0x380..0x3ff`), we cannot accommodate `0x100` bytes of contiguous memory and thus we cannot run process E on the system. This problem is common in segmentation and is known as fragmentation. 
 
 # Virtual Memory/Paging
 
-The modern scheme used is virtual memory/paging. 
+The modern scheme used is virtual memory/paging. This system was devised to solve the fragmentation problem 
 
