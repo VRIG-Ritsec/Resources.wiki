@@ -380,7 +380,7 @@ cd ~/os
 QEMU will wait for a gdb connection. So, open up a new terminal, ssh to your OpenStack machine and run the following commands:
 ```bash
 cd ~/os
-gdb -x gdb.sh kernel
+./start_gdb.sh
 ```
 The -x option executes gdb commands from a file. In our case, `gdb.sh` sets our architecture to `i386:x86-64`, connects to QEMU and sets a hardware-assisted breakpoint on `_start`.
 
